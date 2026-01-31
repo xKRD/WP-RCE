@@ -49,7 +49,7 @@ python WP-RCE.py --mass targets.txt --export
 
 ---
 
-## 📖 Usage
+## Usage
 
 ### Basic Commands
 
@@ -89,7 +89,7 @@ site3.com
 
 ---
 
-## 🎯 CVE Coverage
+## CVE Coverage
 
 ### 2025 CVEs
 - CVE-2025-5394 - Alone Theme (Critical 9.8)
@@ -110,7 +110,7 @@ site3.com
 
 ---
 
-## 📊 Output Examples
+## Output Examples
 
 ### Terminal Output
 ```
@@ -126,7 +126,7 @@ site3.com
 
 ---
 
-## ⚙️ Performance Tuning
+## Performance Tuning
 
 | Threads | Speed | Stability | Use Case |
 |---------|-------|-----------|----------|
@@ -149,7 +149,7 @@ Install: `pip install -r requirements.txt`
 
 ---
 
-## 📧 Contact
+## Contact
 
 - **Author:** Shada007 [Shada Kurdistani]
 - **Website:** WwW.Hackers.Krd
