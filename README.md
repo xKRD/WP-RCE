@@ -24,8 +24,8 @@ Advanced WordPress vulnerability scanner targeting **30+ critical RCE vulnerabil
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/wp-rce-scanner.git
-cd wp-rce-scanner
+git clone https://github.com/xKRD/WP-RCE.git
+cd WP-RCE
 pip install -r requirements.txt
 ```
 
